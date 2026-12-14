@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Yaikob Tamrat">
+    <meta name="description"
+        content="Yaikob Tamrat - Software Engineering Student, Web Developer and Database Administrator.">
+
+    <title>Yaikob Tamrat | Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="jack.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Yaikob<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="welcome-text">
+                <span class="status-dot"></span>
+                Welcome to my personal portfolio
+            </p>
+
+            <h1>
+                 <span class="highlight">Yaikob Tamrat</span>
+            </h1>
+
+            <h2 class="profession">
+                <span id="changing-text"></span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+                I build practical software applications,
+                modern websites and reliable digital solutions.
+                Welcome to my professional portfolio.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Projects
+                </a>
+
+                <a href="resume.pdf"
+                    class="btn secondary-btn"
+                    download>
+                    Download My Resume
+                </a>
+
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://github.com/yequtamu-sudo/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/yaikob-tamrat-208767448/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yequtamu@gmail.com"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Email
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">GET TO KNOW ME</p>
+
+            <h2>About <span>Me</span></h2>
+
+        </div>
+
+        <div class="about-card">
+
+            <!-- PROFILE PHOTO -->
+            <div class="profile-image">
+                <img src="images/profile.jpg" alt="Yaikob Tamrat">
+            </div>
+
+            <div class="about-text">
+
+                <p class="about-label">A LITTLE INTRODUCTION</p>
+
+                <h3>Who Am I?</h3>
+
+                <p class="about-description">
+                    I am a Software Engineering student at
+                    Wachamo University with a strong passion
+                    for creating meaningful technology solutions.
+                    My interests include software development,
+                    modern web technologies, database administration
+                    and distributed systems.
+                </p>
+
+                <p class="about-description">
+                    I enjoy exploring new technologies,
+                    solving challenging programming problems
+                    and transforming creative ideas into
+                    practical, efficient and user-friendly
+                    applications.
+                </p>
+
+                <p class="about-description">
+                    My ambition is to grow into a skilled
+                    software engineer who builds reliable,
+                    innovative and impactful digital solutions
+                    that make a difference in the real world.
+                </p>
+
+                <a href="#contact" class="btn primary-btn">
+                    Let's Connect
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">MY EXPERTISE</p>
+
+            <h2>Technical <span>Skills</span></h2>
+
+            <p class="section-description">
+                Technologies and tools I work with and continue to develop.
+            </p>
+
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <div class="skill-icon">☕</div>
+                <h3>Java</h3>
+                <p>Object-Oriented Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML & CSS</h3>
+                <p>Web Structure and Design</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Interactive Web Development</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🗄️</div>
+                <h3>MySQL</h3>
+                <p>Database Management</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">⚙️</div>
+                <h3>C++</h3>
+                <p>Programming and Embedded Systems</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🔧</div>
+                <h3>Git & GitHub</h3>
+                <p>Version Control</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">💻</div>
+                <h3>Java Swing</h3>
+                <p>Desktop Application Development</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon">🌍</div>
+                <h3>Distributed Systems</h3>
+                <p>Networking and Distributed Applications</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="projects">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">MY WORK</p>
+
+            <h2>Featured <span>Projects</span></h2>
+
+            <p class="section-description">
+                Some of my software engineering and development projects.
+            </p>
+
+        </div>
+
+        <div class="projects-container">
+
+            <!-- PROJECT 1 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <span>🚦</span>
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-category">EMBEDDED SYSTEMS</p>
+
+                    <h3>4-Way Arduino Traffic Light Controller</h3>
+
+                    <p>
+                        An embedded system implementing four-way
+                        traffic light sequencing integrated with
+                        an LCD display and temperature monitoring.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Arduino</span>
+                        <span>C++</span>
+                        <span>Hardware</span>
+                    </div>
+
+                    <a href="https://github.com/yequtamu-sudo/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View on GitHub →
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- PROJECT 2 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <span>🚌</span>
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-category">DESKTOP APPLICATION</p>
+
+                    <h3>Hossana Terminal Management System</h3>
+
+                    <p>
+                        A Java desktop application designed to manage
+                        regional bus terminal routes, schedules,
+                        passenger ticketing and data persistence.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Java Swing</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <a href="https://github.com/yequtamu-sudo/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View on GitHub →
+                    </a>
+
+                </div>
+            </article>
+
+
+            <!-- PROJECT 3 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <span>💻</span>
+                </div>
+
+                <div class="project-content">
+
+                    <p class="project-category">WEB DEVELOPMENT</p>
+
+                    <h3>Web Development Projects</h3>
+
+                    <p>
+                        A collection of web development projects,
+                        responsive websites and practical software
+                        engineering assignments.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/yequtamu-sudo/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-link">
+                        View on GitHub →
+                    </a>
+
+                </div>
+            </article>
+
+        </div>
+
+        <div class="all-projects">
+
+            <a href="https://github.com/yequtamu-sudo/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn primary-btn">
+                Explore All My Repositories
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">LET'S CONNECT</p>
+
+            <h2>Get In <span>Touch</span></h2>
+
+        </div>
+
+        <div class="contact-card">
+
+            <!-- CLICKABLE EMAIL ICON -->
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yequtamu@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-icon"
+                aria-label="Send me an email">
+                ✉
+            </a>
+
+            <h3>Let's Connect and Create Something Great!</h3>
+
+            <p>
+                Have a project idea, collaboration opportunity
+                or simply want to connect?
+
+                I would love to hear from you.
+                Choose your preferred platform below.
+            </p>
+
+            <h4 class="contact-through">
+                Contact Me Through
+            </h4>
+
+            <div class="contact-socials">
+
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yequtamu@gmail.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-option">
+
+                    <span>✉</span>
+                    <strong>Email</strong>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/yaikob-tamrat-208767448/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-option">
+
+                    <span>in</span>
+                    <strong>LinkedIn</strong>
+
+                </a>
+
+                <a href="https://github.com/yequtamu-sudo/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="contact-option">
+
+                    <span>⌘</span>
+                    <strong>GitHub</strong>
+
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Yaikob Tamrat. All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="jack.js"></script>
+
+</body>
+</html>
